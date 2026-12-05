@@ -1,0 +1,6 @@
+Estrategia (Brazo),Multiplicador,Selecciones Promedio (UCB1),% Elección (UCB1),% Elección (Epsilon-Greedy),Recompensa Esperada Estimada (Q)
+Brazo 0: -10% (Liquidación),0.9,1786.8,59.56,57.63,0.8551
+Brazo 1: -5% (Competitivo),0.95,1015.4,33.85,33.11,0.8274
+Brazo 2: 0% (Mercado),1.0,156.8,5.22,4.88,0.8013
+Brazo 3: +5% (Margen Alto),1.05,33.0,1.1,2.33,0.7146
+Brazo 4: +12% (Premium/Riesgo),1.12,8.0,0.27,2.04,0.49
